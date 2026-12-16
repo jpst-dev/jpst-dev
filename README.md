@@ -18,6 +18,7 @@ Desenvolvedor **Full Stack** com 4+ anos construindo produtos web, do **Design S
 
 - 💼 Hoje no **Mercado Eletrônico**: interfaces em Vue/Nuxt, APIs REST em .NET e evolução do Design System da plataforma.
 - 🤖 **AI-Assisted Engineering**: Claude Code e Cursor para prototipar, refatorar e gerar testes — sempre com revisão humana.
+- 🖥️ Apps desktop com **Tauri 2 e Rust**: o [Maestro](https://github.com/jpst-dev/maestro), que uso todo dia com agentes de código, e o [Nightjar](https://github.com/jpst-dev/nightjar), de voz e tela para o meu grupo de amigos.
 - 🧪 Testes desde o início: **TDD**, Jest, Vitest e Cypress.
 - 🎯 Objetivo: construir interfaces que unam rigor técnico e usabilidade impecável.
 
@@ -39,6 +40,13 @@ Desenvolvedor **Full Stack** com 4+ anos construindo produtos web, do **Design S
   </a>
 </p>
 
+**Desktop**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=tauri,rust,sqlite" />
+  </a>
+</p>
+
 **Testes, Ferramentas & DevOps**
 <p align="left">
   <a href="https://skillicons.dev">
@@ -52,10 +60,12 @@ Desenvolvedor **Full Stack** com 4+ anos construindo produtos web, do **Design S
 
 | Projeto | Stack | Descrição |
 | :--- | :--- | :--- |
+| 🎼 **[Maestro](https://github.com/jpst-dev/maestro)** · [no portfólio](https://jteixeira.dev/projetos/maestro) | `Tauri 2`, `Rust`, `React`, `TS` | App desktop para trabalhar com várias sessões do Claude Code ao mesmo tempo, com um quadro que acompanha cada tarefa até o merge do PR. É a ferramenta que uso todo dia. |
+| 🏛️ **[Veritas Fidei](https://github.com/jpst-dev/veritas-fidei)** · [veritas.jteixeira.dev](https://veritas.jteixeira.dev) | `Nuxt 4`, `Nuxt Content`, `TS` | Formação e defesa da fé católica: artigos revisados e trilhas de estudo, gerado estático com padrão editorial verificado no build. |
 | 🎮 **[DealsGamer](https://github.com/jpst-dev/gamedeals)** · [dealsgamer.com](https://dealsgamer.com) | `Nuxt 3`, `TS`, `Nuxt UI`, `Pinia` | Comparador de ofertas de jogos para PC, no ar com domínio próprio. SSR, proxy de API no servidor e cache SWR. |
+| 🎙️ **[Nightjar](https://github.com/jpst-dev/nightjar)** · [no portfólio](https://jteixeira.dev/projetos/nightjar) | `Tauri 2`, `Rust (axum)`, `React`, `LiveKit` | Voz e compartilhamento de tela para Windows, feito para o meu grupo de amigos: servidor próprio em Rust, tela até 1080p a 60 fps em AV1, chat e atualização automática. |
 | 🎬 **[CineMatch](https://github.com/jpst-dev/cinematch)** · [cinematch.jteixeira.dev](https://cinematch.jteixeira.dev) | `Vue 3`, `TS`, `Tailwind`, `Vercel Functions` | Descoberta de filmes com visual de sala de cinema: destaque em carrossel, fileiras, trailer e onde assistir. Chave da API protegida num proxy no servidor. |
 | 💰 **[Finance Dashboard](https://github.com/jpst-dev/finance-dashboard)** · [finance.jteixeira.dev](https://finance.jteixeira.dev) | `Vue 3`, `TS`, `Pinia`, `Chart.js` | Finanças pessoais e carteira de cripto num só painel, com preços em reais em tempo real e dados de exemplo para explorar. |
-| 🏛️ **[Veritas Fidei](https://github.com/jpst-dev/veritas-fidei)** · [veritas.jteixeira.dev](https://veritas.jteixeira.dev) | `Nuxt 4`, `Nuxt Content`, `TS` | Formação e defesa da fé católica: artigos revisados e trilhas de estudo, gerado estático com padrão editorial verificado no build. |
 | 💼 **[jteixeira.dev](https://github.com/jpst-dev/jteixeira)** · [site](https://jteixeira.dev) | `Astro`, `Vue`, `Tailwind` | Meu portfólio: PT/EN, CV gerado do mesmo conteúdo, Lighthouse 100 em acessibilidade e SEO. |
 
 ---
